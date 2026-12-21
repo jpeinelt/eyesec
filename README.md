@@ -13,7 +13,7 @@ The solution consists of two executables:
 
 ### Prerequisites
 
-- Go 1.26 or newer
+- Go 1.27 or newer
 
 ### Configuration
 
